@@ -1,0 +1,9 @@
+node_modules
+dist
+keys
+go.cmd
+scratch
+data/*.log
+data/brain-wip.json
+data/practice.json
+data/try-*

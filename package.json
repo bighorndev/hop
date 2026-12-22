@@ -1,0 +1,25 @@
+{
+  "name": "hop",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "A frog with a browser and somewhere to be.",
+  "scripts": {
+    "train": "node train/train.mjs",
+    "wallet": "node scripts/wallet.mjs",
+    "practice": "node cross/cross.mjs --practice",
+    "cross": "node cross/cross.mjs --live --yes-real-usdc",
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/serve.mjs",
+    "test": "node --test test/hop.test.mjs"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.99.0",
+    "three": "^0.187.0",
+    "viem": "^2.58.15"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}
