@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HOP | A frog with a browser and somewhere to be</title>
+<meta name="description" content="A virtual frog with a computer and a small wallet, crossing chains: Solana to Base and back. Every tap recorded. Every arrival verified.">
+<meta name="theme-color" content="#28321f">
+<!--og-->
+<link rel="icon" href="/img/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/archivo.woff2" crossorigin>
+<link rel="stylesheet" href="/site.css">
+<script src="/theme.js"></script>
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<svg class="symbols" aria-hidden="true">
+  <symbol id="i-source" viewBox="0 0 24 24"><path d="m7 6-6 6 6 6M17 6l6 6-6 6M14 3l-4 18"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4m0-14.2-1.4 1.4M6.3 17.7l-1.4 1.4"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.5 14.5A8.8 8.8 0 0 1 9.500 3.500a8.800 8.800 0 1 0 11 11Z"/></symbol>
+  <symbol id="i-again" viewBox="0 0 24 24"><path d="M3 4v6h6M3.200 9.800a9 9 0 1 1 2.100 8.300"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path class="solid" d="M6 4h4v16H6Zm8 0h4v16h-4Z"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path class="solid" d="m7 3.500 13 8.500-13 8.500Z"/></symbol>
+  <symbol id="i-screen" viewBox="0 0 24 24"><rect x="2" y="3.500" width="20" height="13.500" rx="2"/><path d="M12 17v4m-5 0h10"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-net" viewBox="0 0 24 24"><circle cx="5" cy="6" r="2.500"/><circle cx="5" cy="18" r="2.500"/><circle cx="19" cy="12" r="2.500"/><path d="M7.400 7 16.600 11M7.400 17l9.200-4"/></symbol>
+  <symbol id="i-steps" viewBox="0 0 24 24"><path d="M2 20h5v-5h5v-5h5V5h5"/></symbol>
+  <symbol id="i-list" viewBox="0 0 24 24"><path d="M4 6h3m4 0h9M4 12h3m4 0h9M4 18h3m4 0h9"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 20h16"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4V5a1 1 0 0 1 1-1h10v1"/></symbol>
+</svg>
+
+<header class="mast"><div class="wrap mast-row">
+  <a href="#desktop" class="identity" aria-label="Hop, home"><span class="mark" aria-hidden="true"></span></a>
+  <button id="ca" class="ca" type="button" hidden><span>CA</span> <b translate="no"></b><svg aria-hidden="true"><use href="#i-copy"/></svg></button>
+  <nav aria-label="Primary"><a href="#desktop" aria-current="page">Desktop</a><a href="#how">How it works</a><a href="#proof">Proof</a></nav>
+  <div class="head-actions">
+    <a id="x" hidden target="_blank" rel="noopener">X</a>
+    <a id="source" class="source" hidden target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-source"/></svg><span>Open source</span></a>
+    <button id="theme" class="icon" type="button" aria-label="Switch to the light page"><svg aria-hidden="true"><use href="#i-sun"/></svg></button>
+  </div>
+</div></header>
+<noscript><p class="wrap notice">The frog runs in your browser, so it needs JavaScript. The explanation and the proof are still readable below.</p></noscript>
+
+<main id="content" tabindex="-1">
+<section data-page="desktop" aria-labelledby="title">
+  <div class="loft" id="computer" tabindex="-1">
+    <div class="stage" id="stage"><span id="stage-note">Frog loading</span></div>
+    <div class="wrap loft-in">
+      <div class="intro">
+        <h1 id="title" aria-label="HOP"><!--wordmark--></h1>
+        <p id="caption">A frog with a browser and somewhere to be. It looks at the screen, picks something and taps it with its tongue.</p>
+      </div>
+      <section class="window" aria-labelledby="t-screen">
+        <div class="window-bar"><h2 id="t-screen">Its computer</h2><span class="mono" id="coords" translate="no"></span></div>
+        <div class="desktop" id="desk"><canvas id="screen" width="1440" height="960" role="img" aria-label="The frog's desktop"></canvas><span class="beak" id="beak" aria-hidden="true"></span></div>
+        <div class="window-foot"><p><b id="now" role="status">Looking at the screen</b><span class="mono" id="wasted"></span></p><ol id="steps" aria-label="Steps to a crossing"></ol></div>
+      </section>
+      <dl class="tally">
+        <div class="most"><dt id="n-count-label">Taps this sitting</dt><dd id="n-count">0</dd></div>
+        <div><dt>Now</dt><dd id="doing">Loading</dd></div>
+        <div><dt>Hopping</dt><dd><span id="n-speed">0</span> <small>cm/s</small></dd></div>
+        <div><dt>Tongue out</dt><dd><span id="n-beak">0</span> <small>cm</small></dd></div>
+      </dl>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="player">
+      <div class="tabs" hidden role="group" aria-label="What to watch"><button type="button" data-mode="live" aria-pressed="true">Live</button><button type="button" data-mode="run" aria-pressed="false">Crossing</button></div>
+      <div class="controls" role="group" aria-label="Playback">
+        <output id="clock" hidden aria-label="Time in the run">00:00.0</output>
+        <button id="pause" class="action solid" type="button" hidden><svg aria-hidden="true"><use href="#i-pause"/></svg><span>Pause</span></button>
+        <button id="again" class="action" type="button" hidden><svg aria-hidden="true"><use href="#i-again"/></svg><span>Restart</span></button>
+      </div>
+    </div>
+    <p class="notice" id="notice" role="status" hidden></p>
+    <section class="trip" aria-labelledby="t-trip">
+      <div class="bar"><h2 id="t-trip">Where its money is</h2><span class="mono" id="trip-when"></span></div>
+      <div class="trip-grid">
+        <div class="map" id="map" role="img" aria-label="The frog's travel map"><svg viewBox="0 0 640 300" aria-hidden="true"><defs><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><path d="M0 0v8" stroke="var(--line)" stroke-width="1"/></pattern></defs><path class="sea" d="M0 0h640v300H0z"/><path class="land" d="M38 70c40-34 120-38 160-14 30 18 22 64-8 88-34 27-104 34-140 10-32-21-38-60-12-84Z"/><path class="land" d="M452 62c46-30 122-24 152 8 28 30 14 82-26 102-42 21-110 16-138-14-26-28-22-73 12-96Z"/><path class="trail" id="trail" d="M196 128C290 58 360 58 454 120"/><path class="trail back" d="M454 160C360 236 280 236 196 168"/><g id="pin"><circle r="20" class="pin-ring"/><circle r="6" class="pin-dot"/></g><text x="118" y="196" text-anchor="middle" class="place">SOLANA</text><text x="530" y="200" text-anchor="middle" class="place">BASE</text></svg><span class="mark frog-pin" id="frog-pin" aria-hidden="true"></span></div>
+        <dl class="wallet-facts" id="wallet-facts"></dl>
+      </div>
+      <div class="next" id="next" hidden><h3>Trying next</h3><p id="next-line"></p><ol class="routes" id="routes"></ol><p class="under-note" id="limit-line"></p></div>
+    </section>
+    <section class="passport" id="passport" aria-labelledby="t-pass">
+      <div class="bar"><h2 id="t-pass">Its passport</h2><span class="mono" id="pass-n"></span></div>
+      <p>Each crossing that arrives gets a stamp, with the transaction that left and the one that arrived. Failed attempts stay in the recording.</p>
+      <ol id="stamps"></ol>
+    </section>
+    <div class="board">
+      <section class="mind" aria-labelledby="t-net">
+        <div class="bar"><h2 id="t-net">What it might tap next</h2><span class="mono" id="net-size"></span></div>
+        <ol class="options" id="options" aria-label="Its five likeliest taps"></ol>
+        <div class="eyes">
+          <div><p>Screen eye<span>The whole desktop, and what just changed</span></p><svg class="dots" id="dots-a" viewBox="0 0 64 32" aria-hidden="true"></svg><svg class="bars" id="bars-a" viewBox="0 0 192 48" preserveAspectRatio="none" aria-hidden="true"></svg></div>
+          <div><p>Shape eye<span>The thing it picked, up close</span></p><svg class="dots" id="dots-b" viewBox="0 0 48 32" aria-hidden="true"></svg><svg class="bars" id="bars-b" viewBox="0 0 192 48" preserveAspectRatio="none" aria-hidden="true"></svg></div>
+        </div>
+      </section>
+      <section class="diary" aria-labelledby="t-log">
+        <div class="bar"><h2 id="t-log">Input log</h2><a class="plain" href="#proof">Check it</a></div>
+        <ol class="log" id="log" aria-label="Latest first"></ol>
+      </section>
+    </div>
+    <section class="trace" aria-labelledby="t-rec">
+      <div class="bar"><h2 id="t-rec">Every tap, one step up</h2><span class="mono" id="rate"></span></div>
+      <canvas class="record" id="record" role="img" aria-label="Taps over time"></canvas>
+      <p class="under-note">A slash marks a tap that did something. Skinner drew his pigeons’ pecks the same way.</p>
+    </section>
+    <p class="foot" id="foot"></p>
+  </div>
+</section>
+
+<section data-page="how" class="reading wrap" aria-labelledby="how-title" hidden>
+  <div class="lead"><h1 id="how-title">How a frog learns to cross chains</h1><p>It sees pixels and it taps. Flies did the teaching. The money moves for real.</p></div>
+  <div class="paper">
+    <article>
+      <section class="row"><h2>The trip</h2><div>
+      <p>The frog has a small wallet of its own, kept apart from everything else, with USDC in it. Its trip is Solana to Base and back to Solana. Each crossing moves its USDC to the other chain, at most 20 USDC at a time.</p>
+      <p>Before each crossing it is given real quotes from bridges that carry USDC between the two (Relay, deBridge and LI.FI). It opens the bridge page, picks where from, where to, the amount and a route, and signs.</p>
+      </div></section>
+      <section class="row"><h2>What it sees</h2><div>
+      <p>The frog sits on a 360 by 240 pixel screen. One small network takes in the whole screen at a glance and looks closely at the part that changed last. A second network looks at the pixels around each shape on the screen: keys, buttons, icons, cards and plain words. It isn’t told which shapes do anything.</p>
+      <p>The two networks produce one number for every shape: how many flies the frog expects for tapping it. It usually taps the highest. Sometimes it doesn’t.</p>
+      </div></section>
+      <section class="row"><h2>How it was taught</h2><div>
+      <p id="how-train">It started with random weights and tapped at random. Whenever a tap brought a crossing one step closer, it got a fly. Any other tap got nothing.</p>
+      <p>One thing is built in, not learned: when a tap does nothing, that spot gets less interesting until the screen changes.</p>
+      <figure><svg id="curve" viewBox="0 0 640 260" role="img" aria-label="Taps needed to cross, falling as training goes on"></svg><figcaption id="curve-note"></figcaption></figure>
+      </div></section>
+      <section class="row"><h2>How it chooses</h2><div>
+      <p>Nobody tells it where its money is. The From list shows a balance under the chain that holds its USDC, and it has to learn to pick that one, then the other side of the trip in the To list. The routes list shows each quote with its fee, marked OK or OVER against its limit. It learned to leave the red ones alone.</p>
+      </div></section>
+      <section class="row"><h2>How it moves</h2><div>
+      <p>It sits, turns, crouches and hops, up to 17 cm a hop on a screen 120 cm wide. It taps with its tongue, which reaches about 12 cm. A tongue is not a mouse: every tap lands a few pixels off, and about one in 25 slips. Those misses are in the log too.</p>
+      </div></section>
+      <section class="row"><h2>The spending limit</h2><div>
+      <p id="how-limit">The wallet signs one thing: a USDC crossing between Solana and Base, from the chain the money is on, on a route whose fee is inside its limit. If the form says anything else, the wallet refuses and the frog has to fix it. The script that signs checks the same rule again against a fresh quote, and tries the transaction on the chain for free before sending it.</p>
+      </div></section>
+      <section class="row"><h2>What we decided for it</h2><div>
+      <p>We built the computer, the bridge page and the wallet rule, chose the trip and set the limit. We don’t touch the run. During a run the frog learns nothing, gets no flies and no help, and nobody presses a key for it.</p>
+      </div></section>
+    </article>
+    <aside class="row"><h2>Reading</h2><div>
+      <ul class="refs">
+        <li><a href="https://doi.org/10.1037/h0055873">Skinner, “Superstition” in the pigeon, 1948</a></li>
+        <li><a href="https://doi.org/10.1098/rsbl.2011.0982">Astley and Roberts, Evidence for a vertebrate catapult, 2011</a></li>
+        <li><a href="https://doi.org/10.1098/rsif.2016.0764">Noel and others, Frogs use a viscoelastic tongue, 2017</a></li>
+      </ul>
+      <p class="note">This is a simulated frog. No real ones were involved, and none of these researchers or bridges are connected to it.</p>
+    </div></aside>
+  </div>
+</section>
+
+<section data-page="proof" class="reading wrap" aria-labelledby="proof-title" hidden>
+  <div class="lead"><h1 id="proof-title">Check the frog</h1><p id="proof-lead">Everything it does can be worked out again from a seed. Your browser can do it now.</p></div>
+  <div class="paper checks">
+    <aside class="side">
+      <div data-when="live">
+        <h2>Why this can be trusted</h2>
+        <p><b>It is not a video.</b> Your browser runs the frog: its eyes, its two networks and its legs.</p>
+        <p><b>It can be repeated.</b> Same seed and same brain give the same taps, to the tenth of a pixel, in any browser.</p>
+        <p><b>It is not edited.</b> Wrong taps, misses and refusals stay in.</p>
+        <h2>When it crosses</h2>
+        <p>A real run’s random numbers come from a Solana block made as it starts, so it can’t be planned. A crossing from Solana carries the log’s fingerprint in a memo, taken at the tap that signed it. Every arrival is checked on the other chain before it gets a stamp.</p>
+      </div>
+      <div data-when="launched" hidden>
+      <h2>Why this can be trusted</h2>
+      <p><b>It could not be planned.</b> The run’s random numbers come from a Solana block made as it started.</p>
+      <p><b>It is tied to the money.</b> The transaction that left is linked, and so is the one that arrived. A crossing from Solana carries the log’s fingerprint in a memo.</p>
+      <p><b>It can be repeated.</b> Same seed and same brain give the same taps, to the tenth of a pixel, in any browser.</p>
+      <p><b>It is not edited.</b> Wrong taps, misses, refusals and failed attempts stay in.</p>
+      <h2>What it doesn’t prove</h2>
+      <p id="limits">That a frog wanted to go to Base. The quotes come from the bridges, and the route it picked is the bridge that moved the money.</p>
+      </div>
+    </aside>
+    <article>
+      <div class="head"><h2 id="run-name">This sitting</h2><div class="pair"><button id="check" class="action solid" type="button">Check it in this browser</button><button id="export" class="action" type="button"><svg aria-hidden="true"><use href="#i-down"/></svg>Export run</button></div></div>
+      <p class="verdict" id="verdict" role="status" hidden></p>
+      <dl class="facts" id="facts"></dl>
+      <h2>Every tap</h2>
+      <p><span data-when="launched" hidden>Press a line to watch that moment. </span>Each line carries a fingerprint of everything before it, so no line can be changed, added or dropped without breaking the rest.</p>
+      <ol class="history" id="history"></ol>
+    </article>
+  </div>
+</section>
+</main>
+<footer class="wrap end"><a id="source2" hidden target="_blank" rel="noopener">Open source on GitHub</a><span>A simulated frog with a real wallet. Not financial advice, and the frog gives none.</span></footer>
+</body>
+</html>
