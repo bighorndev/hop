@@ -1,6 +1,6 @@
 # HOP
 
-**[hop-frog.vercel.app](https://hop-frog.vercel.app)**
+**[www.hopfrog.fun](https://www.hopfrog.fun)**
 
 A frog with a browser and somewhere to be. It looks at the pixels on a small desktop, taps the buttons with its tongue,
 and tries to move its USDC between Solana and Base through a real bridge. Every tap is recorded, and anyone can run the
