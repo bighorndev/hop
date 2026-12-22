@@ -14,7 +14,7 @@ for (const p of paths) {
   if (FULL) {
     const h = await b.ev('document.documentElement.scrollHeight');
     // reveal everything that waits for scroll
-    await b.ev("document.querySelectorAll('.rv').forEach(e=>e.classList.add('is-in'))");
+    await b.ev("document.querySelectorAll('.rv').forEach(e=>e.classList.add('in'))");
     await b.size(W, Math.min(h, 9000), DPR); await new Promise((r) => setTimeout(r, 1200));
   } else if (process.env.SCROLL) { await b.ev(`scrollTo(0, ${Number(process.env.SCROLL)})`); await new Promise((r) => setTimeout(r, 1200)); }
   const s = await b.send('Page.captureScreenshot', { format: 'jpeg', quality: 82 });
