@@ -1,0 +1,31 @@
+{
+ "funds": "solana",
+ "balance": 10,
+ "sample": true,
+ "routes": [
+  {
+   "name": "Relay",
+   "gets": 9.98,
+   "fee": 0.02,
+   "secs": 1
+  },
+  {
+   "name": "deBridge",
+   "gets": 9.69,
+   "fee": 1.17,
+   "secs": 11
+  },
+  {
+   "name": "LI.FI",
+   "gets": 9.97,
+   "fee": 0.03,
+   "secs": 22
+  }
+ ],
+ "quotedAt": "2026-12-22T19:27:47.346Z",
+ "wallets": {
+  "solana": "3oQWStqAGhRVpw1uwJCscshMCLVQMioBsRj7yiGAztzw",
+  "base": "0x0516548bD37A16f9B0212e4Fac4053A6F3a6D74B",
+  "usdc": "GNvtfnnY4xQuMNySmniMY5M4Qg3YSzMBRmUb5ycFhcGV"
+ }
+}

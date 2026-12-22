@@ -1,0 +1,126 @@
+{
+ "taps": 400000,
+ "flies": 35948,
+ "brain": "b0dd106784eae7c2e799a7fa8481cfeef797ace1f44dd0acccd1edbbf45a90eb",
+ "weights": 85075,
+ "curve": [
+  {
+   "taps": 24992,
+   "flies": 2111,
+   "median": 97,
+   "worst": 200,
+   "finished": 0.7142857142857143
+  },
+  {
+   "taps": 49984,
+   "flies": 4331,
+   "median": 200,
+   "worst": 200,
+   "finished": 0.42857142857142855
+  },
+  {
+   "taps": 74976,
+   "flies": 6585,
+   "median": 200,
+   "worst": 200,
+   "finished": 0.2857142857142857
+  },
+  {
+   "taps": 99968,
+   "flies": 8829,
+   "median": 60,
+   "worst": 106,
+   "finished": 1
+  },
+  {
+   "taps": 124960,
+   "flies": 11192,
+   "median": 14,
+   "worst": 17,
+   "finished": 1
+  },
+  {
+   "taps": 149952,
+   "flies": 13519,
+   "median": 13,
+   "worst": 16,
+   "finished": 1
+  },
+  {
+   "taps": 174944,
+   "flies": 15781,
+   "median": 12,
+   "worst": 20,
+   "finished": 1
+  },
+  {
+   "taps": 199936,
+   "flies": 18099,
+   "median": 13,
+   "worst": 19,
+   "finished": 1
+  },
+  {
+   "taps": 224928,
+   "flies": 20376,
+   "median": 12,
+   "worst": 17,
+   "finished": 1
+  },
+  {
+   "taps": 249920,
+   "flies": 22646,
+   "median": 12,
+   "worst": 17,
+   "finished": 1
+  },
+  {
+   "taps": 274912,
+   "flies": 24864,
+   "median": 14,
+   "worst": 20,
+   "finished": 1
+  },
+  {
+   "taps": 299904,
+   "flies": 27120,
+   "median": 12,
+   "worst": 15,
+   "finished": 1
+  },
+  {
+   "taps": 324896,
+   "flies": 29349,
+   "median": 12,
+   "worst": 17,
+   "finished": 1
+  },
+  {
+   "taps": 349888,
+   "flies": 31553,
+   "median": 12,
+   "worst": 13,
+   "finished": 1
+  },
+  {
+   "taps": 374880,
+   "flies": 33748,
+   "median": 12,
+   "worst": 14,
+   "finished": 1
+  },
+  {
+   "taps": 399872,
+   "flies": 35938,
+   "median": 12,
+   "worst": 13,
+   "finished": 1
+  }
+ ],
+ "final": {
+  "tries": 60,
+  "best": 11,
+  "median": 11,
+  "worst": 15
+ }
+}
